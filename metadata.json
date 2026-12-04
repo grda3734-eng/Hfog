@@ -1,0 +1,6 @@
+{
+  "name": "epsilon",
+  "description": "epsilon — ماشین‌حساب مهندسی جهانی با پشتیبانی از ۸ زبان، اعداد مختلط، نمودارساز تحلیلی، حل گام‌به‌گام معادلات، ماتریس، فرمول‌ها، آمار، تقویم و خروجی PDF/CSV — ساخته شده توسط رضا زنده دل",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
